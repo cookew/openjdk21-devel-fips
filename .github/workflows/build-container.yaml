@@ -18,7 +18,7 @@ env:
   IMAGE_NAME: openjdk21-devel-fips
   IMAGE_REPOSITORY: cookewe
   REGISTRY: quay.io
-  BASE_IMAGE: cookew/ubi9-minimal
+  BASE_IMAGE: quay.io/cookew/ubi9-minimal
 
 jobs:
   build-and-push:
