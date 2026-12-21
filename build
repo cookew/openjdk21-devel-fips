@@ -23,11 +23,11 @@ done
 if grep -qi 'mikefarah' <<< "$(yq --version 2>/dev/null)"
 then
   VERSION=$(yq eval -r \
-    '.tags[] | select(test("^[0-9]+([.][0-9]+)+$"))' \
+    '.tags[] | select(test("^[0-9]+([.][0-9]+)+-fips$"))' \
     "source/hardening_manifest.yaml" | head -n 1)
 else
   VERSION=$(yq -r \
-    'first(.tags[] | select(test("^[0-9]+([.][0-9]+)+$")))' \
+    'first(.tags[] | select(test("^[0-9]+([.][0-9]+)+-fips$")))' \
     "source/hardening_manifest.yaml")
 fi
 
